@@ -1,0 +1,1 @@
+Before compiling do note that there is a bug in display calibration, and some modifications like disabling the light sensor us needed.
